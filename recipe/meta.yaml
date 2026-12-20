@@ -3,7 +3,7 @@
 
 package:
   name: r-mailr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 530014b1485bfa7efdb46548bd6a751d711bfbfff1000956eb37e8eaefefdb5c
 
 build:
-  number: 4
+  number: 5
   noarch: generic
   rpaths:
     - lib/R/lib/
